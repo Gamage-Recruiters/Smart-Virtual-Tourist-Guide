@@ -7,6 +7,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'models'))
 
 try:
     from budget_optimizer import optimize_budget, check_budget_guardian
+import utils.transport
+import utils.session
 except ImportError as e:
     print(f"Error importing ML model: {e}")
     print("Please make sure you have installed requirements: pip install flask pulp pandas")
